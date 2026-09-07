@@ -246,9 +246,9 @@ section { padding: clamp(4.5rem, 9vw, 8rem) 0; }
 .split__media {
   aspect-ratio: 4/5;
   background: linear-gradient(160deg, var(--paper), var(--cream-deep));
-  border: 1px solid var(--line);
+  border: none;
   position: relative; display: flex; align-items: center; justify-content: center;
-  color: var(--gray-light); text-align: center;
+  color: var(--gray-light); text-align: center; overflow: hidden;
 }
 .split__media .ph { font-size: 0.72rem; letter-spacing: 0.24em; text-transform: uppercase; padding: 1rem; }
 /* Foto real cuando exista */
