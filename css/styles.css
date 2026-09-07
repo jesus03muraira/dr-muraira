@@ -259,6 +259,20 @@ section { padding: clamp(4.5rem, 9vw, 8rem) 0; }
 .stat__num { font-family: var(--serif); font-size: 2.6rem; color: var(--gold-deep); line-height: 1; }
 .stat__label { font-size: 0.72rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--gray); margin-top: 0.5rem; }
 
+/* Columna con foto + logos de universidades */
+.split__col { display: flex; flex-direction: column; }
+.edu { margin-top: 1.8rem; }
+.edu__label { font-size: 0.7rem; letter-spacing: 0.24em; text-transform: uppercase; color: var(--gold-deep); display: block; margin-bottom: 1rem; }
+.edu__logos { display: flex; align-items: stretch; gap: 1rem; }
+.edu__logo {
+  flex: 1 1 0; min-width: 0; height: 76px;
+  background: var(--white); border: 1px solid var(--line); border-radius: 5px;
+  display: flex; align-items: center; justify-content: center; padding: 0.8rem 1rem;
+  transition: transform 0.35s var(--ease), box-shadow 0.35s var(--ease);
+}
+.edu__logo img { max-height: 100%; max-width: 100%; width: auto; object-fit: contain; }
+.edu__logo:hover { transform: translateY(-3px); box-shadow: 0 12px 26px -16px rgba(22,22,26,0.4); }
+
 /* =========================================================
    Credentials
    ========================================================= */
