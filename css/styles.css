@@ -261,17 +261,19 @@ section { padding: clamp(4.5rem, 9vw, 8rem) 0; }
 
 /* Columna con foto + logos de universidades */
 .split__col { display: flex; flex-direction: column; }
-.edu { margin-top: 1.8rem; }
-.edu__label { font-size: 0.7rem; letter-spacing: 0.24em; text-transform: uppercase; color: var(--gold-deep); display: block; margin-bottom: 1rem; }
-.edu__logos { display: flex; align-items: stretch; gap: 1rem; }
+.edu { margin-top: 2rem; }
+.edu__label { font-size: 0.7rem; letter-spacing: 0.24em; text-transform: uppercase; color: var(--gold-deep); display: block; margin-bottom: 1.1rem; }
+.edu__logos { display: flex; align-items: flex-start; gap: 1.1rem; }
+.edu__item { flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; }
 .edu__logo {
-  flex: 1 1 0; min-width: 0; height: 76px;
-  background: var(--white); border: 1px solid var(--line); border-radius: 5px;
-  display: flex; align-items: center; justify-content: center; padding: 0.8rem 1rem;
+  width: 100%; height: 118px;
+  background: var(--white); border: 1px solid var(--line); border-radius: 6px;
+  display: flex; align-items: center; justify-content: center; padding: 1.1rem 1.2rem;
   transition: transform 0.35s var(--ease), box-shadow 0.35s var(--ease);
 }
 .edu__logo img { max-height: 100%; max-width: 100%; width: auto; object-fit: contain; }
-.edu__logo:hover { transform: translateY(-3px); box-shadow: 0 12px 26px -16px rgba(22,22,26,0.4); }
+.edu__item:hover .edu__logo { transform: translateY(-3px); box-shadow: 0 14px 30px -18px rgba(22,22,26,0.45); }
+.edu__cap { margin-top: 0.8rem; font-size: 0.66rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--gray); text-align: center; line-height: 1.5; }
 
 /* =========================================================
    Credentials
