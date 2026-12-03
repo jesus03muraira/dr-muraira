@@ -48,7 +48,12 @@
       document.body.style.overflow = open ? "hidden" : "";
     });
     links.querySelectorAll("a").forEach((a) =>
-      a.addEventListener("click", () => {
+      a.addEventListener("click", (e) => {
+        // El disparador "Procedimientos" solo abre el submenú: no navega ni cierra el menú.
+        if (a.classList.contains("nav__drop-toggle")) {
+          e.preventDefault();
+          return;
+        }
         links.classList.remove("open");
         toggle.classList.remove("open");
         document.body.style.overflow = "";

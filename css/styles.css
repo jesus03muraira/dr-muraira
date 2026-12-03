@@ -134,6 +134,34 @@ section { padding: clamp(4.5rem, 9vw, 8rem) 0; }
 .nav__cta::after { display: none; }
 .nav__cta:hover { background: var(--gold); color: #fff !important; }
 
+/* Menú desplegable "Procedimientos" */
+.has-dropdown { position: relative; }
+.nav__drop-toggle .caret { font-size: 0.65em; margin-left: 0.3rem; display: inline-block; transition: transform 0.3s var(--ease); }
+.has-dropdown:hover .nav__drop-toggle .caret,
+.has-dropdown:focus-within .nav__drop-toggle .caret { transform: rotate(180deg); }
+.dropdown {
+  list-style: none; margin: 0; padding: 0.5rem 0;
+  position: absolute; top: 100%; left: 50%; transform: translateX(-50%);
+  min-width: 232px;
+  background: rgba(251,250,247,0.98); backdrop-filter: blur(12px);
+  border: 1px solid var(--line);
+  box-shadow: 0 24px 48px -28px rgba(22,22,26,0.45);
+  display: flex; flex-direction: column;
+  opacity: 0; visibility: hidden; transform-origin: top;
+  transition: opacity 0.28s var(--ease), visibility 0.28s var(--ease);
+  z-index: 60;
+}
+.has-dropdown:hover .dropdown,
+.has-dropdown:focus-within .dropdown { opacity: 1; visibility: visible; }
+.dropdown li { width: 100%; }
+.dropdown a {
+  display: block; padding: 0.75rem 1.5rem;
+  font-size: 0.7rem; letter-spacing: 0.14em; text-transform: uppercase;
+  color: var(--ink); white-space: nowrap; transition: background 0.25s, color 0.25s;
+}
+.dropdown a::after { display: none; }
+.dropdown a:hover, .dropdown a.active { background: var(--cream-deep); color: var(--gold-deep); }
+
 .nav__toggle { display: none; flex-direction: column; gap: 5px; background: none; border: 0; cursor: pointer; z-index: 110; }
 .nav__toggle span { width: 26px; height: 1.5px; background: var(--ink); transition: all 0.35s var(--ease); }
 .nav__toggle.open span:nth-child(1) { transform: translateY(6.5px) rotate(45deg); }
@@ -321,6 +349,42 @@ section { padding: clamp(4.5rem, 9vw, 8rem) 0; }
 .cta p { color: var(--gray); max-width: 560px; margin: 1.2rem auto 2.4rem; }
 
 /* =========================================================
+   Antes y Después
+   ========================================================= */
+.ba-note {
+  max-width: 760px; margin: 0 auto 3.5rem; padding: 1.6rem 1.8rem;
+  border: 1px solid var(--line); border-left: 2px solid var(--gold);
+  background: var(--paper);
+}
+.ba-note p { font-size: 0.92rem; color: var(--gray); line-height: 1.7; margin: 0; }
+.ba-note strong { color: var(--ink); font-weight: 500; }
+
+.ba-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: clamp(2rem, 4vw, 3rem); }
+.ba-card { border: 1px solid var(--line); background: var(--white); }
+.ba-card__head {
+  display: flex; align-items: baseline; gap: 0.8rem;
+  padding: 1.2rem 1.4rem; border-bottom: 1px solid var(--line);
+}
+.ba-card__head .proc__index { position: static; font-size: 0.8rem; }
+.ba-card__head h3 { font-size: 1.35rem; margin: 0; }
+.ba-pair { display: grid; grid-template-columns: 1fr 1fr; }
+.ba-slot {
+  position: relative; aspect-ratio: 4 / 5;
+  background: linear-gradient(140deg, var(--cream-deep), var(--cream));
+  display: flex; align-items: center; justify-content: center; text-align: center;
+  color: var(--gold-deep);
+}
+.ba-slot + .ba-slot { border-left: 1px solid var(--line); }
+.ba-slot img { width: 100%; height: 100%; object-fit: cover; }
+.ba-slot__tag {
+  position: absolute; top: 0.8rem; left: 0.8rem;
+  font-size: 0.6rem; letter-spacing: 0.22em; text-transform: uppercase;
+  color: var(--gold-deep); background: rgba(251,250,247,0.9);
+  padding: 0.3rem 0.6rem; border: 1px solid var(--line);
+}
+.ba-slot .ph { font-size: 0.64rem; letter-spacing: 0.22em; text-transform: uppercase; padding: 1rem; opacity: 0.8; }
+
+/* =========================================================
    Contact
    ========================================================= */
 .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(2rem, 6vw, 5rem); margin-top: 3rem; }
@@ -386,6 +450,20 @@ section { padding: clamp(4.5rem, 9vw, 8rem) 0; }
   .nav__links.open { transform: translateX(0); }
   .nav__links a { font-size: 0.9rem; }
 
+  /* En móvil el desplegable se muestra estático e indentado */
+  .has-dropdown { width: 100%; }
+  .nav__drop-toggle { cursor: default; }
+  .nav__drop-toggle .caret { display: none; }
+  .dropdown {
+    position: static; transform: none; min-width: 0;
+    opacity: 1; visibility: visible;
+    background: transparent; backdrop-filter: none; border: 0; box-shadow: none;
+    padding: 1rem 0 0.2rem 0.9rem; gap: 1rem;
+    border-left: 1px solid var(--line); margin-left: 0.2rem;
+  }
+  .dropdown a { padding: 0; font-size: 0.78rem; letter-spacing: 0.1em; }
+  .dropdown a:hover, .dropdown a.active { background: transparent; }
+
   .hero {
     background-image:
       linear-gradient(180deg, rgba(247,244,239,0.55) 0%, rgba(247,244,239,0.82) 55%, var(--cream) 100%),
@@ -400,6 +478,7 @@ section { padding: clamp(4.5rem, 9vw, 8rem) 0; }
   .cred:nth-child(odd) { border-right: 0; }
   .proc { grid-template-columns: 1fr; }
   .proc__media { position: relative; top: 0; max-width: 380px; }
+  .ba-grid { grid-template-columns: 1fr; }
   .contact-grid { grid-template-columns: 1fr; }
   .footer__top { grid-template-columns: 1fr; gap: 2rem; }
 }
