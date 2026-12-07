@@ -248,12 +248,11 @@ section { padding: clamp(4.5rem, 9vw, 8rem) 0; }
 /* =========================================================
    Areas grid (home)
    ========================================================= */
-.areas { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.5rem; margin-top: 3.5rem; }
+.areas { display: grid; grid-template-columns: repeat(2, 1fr); align-items: start; gap: 1.5rem; margin-top: 3.5rem; }
 .area {
   position: relative; overflow: hidden;
-  min-height: 340px;
-  display: flex; flex-direction: column; justify-content: flex-end;
-  padding: 2.4rem;
+  display: flex; flex-direction: column; justify-content: flex-start;
+  padding: 1.6rem 2.2rem 1.9rem;
   background: var(--white); color: var(--ink);
   border: 1px solid var(--line);
   transition: transform 0.5s var(--ease), box-shadow 0.5s var(--ease);
@@ -270,15 +269,13 @@ section { padding: clamp(4.5rem, 9vw, 8rem) 0; }
 }
 .area__media { width: 100%; }
 .area__media img { width: 100%; height: auto; display: block; }
-.area--photo .area__body { padding: 1.5rem 2.4rem 2.2rem; }
-.area--photo h3 { font-size: 1.4rem; margin-bottom: 0.5rem; }
-.area--photo p { font-size: 0.84rem; line-height: 1.55; }
+.area--photo .area__body { padding: 1.25rem 2.2rem 1.6rem; }
 .area:hover { transform: translateY(-6px); box-shadow: 0 22px 50px -30px rgba(22,22,26,0.35); }
 .area:hover::before { opacity: 1; }
 .area__num { font-family: var(--serif); font-size: 0.9rem; color: var(--gold-deep); letter-spacing: 0.2em; margin-bottom: auto; }
-.area h3 { color: var(--ink); margin-bottom: 0.7rem; }
-.area p { color: var(--gray); font-size: 0.95rem; }
-.area__link { margin-top: 1.4rem; font-size: 0.72rem; letter-spacing: 0.22em; text-transform: uppercase; color: var(--gold-deep); display: inline-flex; gap: 0.6rem; }
+.area h3 { color: var(--ink); font-size: 1.55rem; margin-bottom: 0.4rem; }
+.area p { color: var(--gray); font-size: 0.85rem; line-height: 1.5; }
+.area__link { margin-top: 1rem; font-size: 0.72rem; letter-spacing: 0.22em; text-transform: uppercase; color: var(--gold-deep); display: inline-flex; gap: 0.6rem; }
 .area__link span { transition: transform 0.35s var(--ease); }
 .area:hover .area__link span { transform: translateX(6px); }
 
