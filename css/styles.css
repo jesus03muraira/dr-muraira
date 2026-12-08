@@ -178,37 +178,40 @@ section { padding: clamp(4.5rem, 9vw, 8rem) 0; }
   min-height: 100vh;
   display: flex; align-items: center;
   position: relative;
-  background-color: var(--cream);
+  background-color: #3a5560;
   background-image:
-    linear-gradient(90deg, var(--cream) 0%, var(--cream) 26%, rgba(247,244,239,0.82) 42%, rgba(247,244,239,0.32) 56%, rgba(247,244,239,0) 72%),
-    url("../assets/img/portada.jpg");
+    linear-gradient(90deg, rgba(26,46,54,0.45) 0%, rgba(26,46,54,0.12) 32%, rgba(26,46,54,0) 52%, rgba(26,46,54,0.28) 80%, rgba(26,46,54,0.55) 100%),
+    url("../assets/img/hero2.jpg");
   background-repeat: no-repeat, no-repeat;
-  background-position: center, right center;
+  background-position: center, center;
   background-size: cover, cover;
-  color: var(--ink);
+  color: #fff;
   overflow: hidden;
 }
-.hero::after {
-  content: ""; position: absolute; inset: 0;
-  background-image:
-    linear-gradient(var(--line-soft) 1px, transparent 1px),
-    linear-gradient(90deg, var(--line-soft) 1px, transparent 1px);
-  background-size: 90px 90px;
-  opacity: 0.55; pointer-events: none;
-  -webkit-mask-image: radial-gradient(120% 100% at 70% 30%, #000 30%, transparent 80%);
-          mask-image: radial-gradient(120% 100% at 70% 30%, #000 30%, transparent 80%);
+.hero__inner { position: relative; z-index: 2; width: 100%; display: flex; justify-content: flex-end; }
+.hero__content { max-width: 560px; }
+.hero h1 {
+  font-family: "Playfair Display", Georgia, serif;
+  font-weight: 600;
+  font-size: clamp(2.9rem, 5.6vw, 5rem);
+  line-height: 1.04;
+  letter-spacing: 0;
+  color: #fff;
+  margin: 0;
+  text-shadow: 0 2px 34px rgba(16,32,40,0.35);
 }
-.hero__inner { position: relative; z-index: 2; max-width: 600px; }
-.hero h1 { color: var(--ink); margin-bottom: 1.6rem; }
-.hero h1 em { color: var(--gold-deep); }
-.hero__lead { font-size: 1.15rem; color: var(--gray); max-width: 620px; margin-bottom: 2.6rem; }
-.hero__actions { display: flex; gap: 1rem; flex-wrap: wrap; }
-.hero__scroll {
-  position: absolute; bottom: 2.2rem; left: 50%; transform: translateX(-50%);
-  font-size: 0.62rem; letter-spacing: 0.3em; text-transform: uppercase; color: var(--gray-light);
-  z-index: 2; display: flex; flex-direction: column; align-items: center; gap: 0.7rem;
+.hero h1 em { font-style: italic; font-weight: 600; color: var(--gold); }
+.hero__eyebrow {
+  position: absolute; bottom: 2rem; left: 50%; transform: translateX(-50%);
+  z-index: 2; white-space: nowrap;
+  font-family: var(--sans); font-size: 0.7rem; letter-spacing: 0.32em; text-transform: uppercase;
+  color: rgba(255,255,255,0.92);
 }
-.hero__scroll span { width: 1px; height: 46px; background: linear-gradient(var(--gold), transparent); animation: pulse 2.4s infinite; }
+.hero__eyebrow::before {
+  content: ""; display: block; width: 1px; height: 34px;
+  background: linear-gradient(var(--gold), transparent);
+  margin: 0 auto 1rem; opacity: 0.9;
+}
 @keyframes pulse { 0%,100% { opacity: 0.3; } 50% { opacity: 1; } }
 
 /* =========================================================
@@ -489,12 +492,18 @@ section { padding: clamp(4.5rem, 9vw, 8rem) 0; }
   .dropdown a:hover, .dropdown a.active { background: transparent; }
 
   .hero {
+    align-items: flex-end;
     background-image:
-      linear-gradient(180deg, rgba(247,244,239,0.55) 0%, rgba(247,244,239,0.82) 55%, var(--cream) 100%),
-      url("../assets/img/portada.jpg");
+      linear-gradient(180deg, rgba(20,38,46,0.25) 0%, rgba(20,38,46,0.1) 38%, rgba(20,38,46,0.72) 100%),
+      url("../assets/img/hero2.jpg");
     background-position: center, center top;
     background-size: cover, cover;
   }
+  .hero__inner { justify-content: flex-start; padding-bottom: 5.5rem; }
+  .hero__content { max-width: none; }
+  .hero h1 { font-size: clamp(1.95rem, 9.5vw, 3.4rem); }
+  .hero__eyebrow { font-size: 0.6rem; letter-spacing: 0.26em; }
+  .hero__eyebrow::before { height: 26px; margin-bottom: 0.7rem; }
   .areas { grid-template-columns: 1fr; }
   .services { gap: 3rem; margin-top: 2.6rem; }
   .service { grid-template-columns: 1fr; gap: 1.4rem; }
