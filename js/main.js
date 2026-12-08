@@ -80,6 +80,33 @@
     reveals.forEach((el) => el.classList.add("in"));
   }
 
+  /* Parallax sutil del video de filosofía (transición hero → video → doctor) */
+  const pMedia = document.querySelector(".philosophy__media");
+  const pVideo = document.querySelector(".philosophy__video");
+  const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (pMedia && pVideo && !reduceMotion) {
+    let ticking = false;
+    const updateParallax = () => {
+      const r = pMedia.getBoundingClientRect();
+      const vh = window.innerHeight || document.documentElement.clientHeight;
+      // Progreso del centro de la franja a través del viewport: -1 (abajo) → 1 (arriba)
+      const raw = (r.top + r.height / 2 - vh / 2) / (vh / 2 + r.height / 2);
+      const progress = Math.max(-1, Math.min(1, raw));
+      const shift = progress * 22; // px de desplazamiento vertical
+      pVideo.style.transform = "scale(1.08) translateY(" + shift.toFixed(1) + "px)";
+      ticking = false;
+    };
+    const requestParallax = () => {
+      if (!ticking) {
+        ticking = true;
+        window.requestAnimationFrame(updateParallax);
+      }
+    };
+    window.addEventListener("scroll", requestParallax, { passive: true });
+    window.addEventListener("resize", requestParallax, { passive: true });
+    updateParallax();
+  }
+
   /* Año dinámico en el pie */
   const yr = document.querySelector("[data-year]");
   if (yr) yr.textContent = new Date().getFullYear();
