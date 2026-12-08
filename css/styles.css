@@ -288,7 +288,7 @@ section { padding: clamp(4.5rem, 9vw, 8rem) 0; }
 .service--reverse .service__media { order: 2; }
 .service__text { max-width: 440px; }
 .service__rule { display: block; width: 44px; height: 1px; background: var(--gold); margin-bottom: 1.5rem; }
-.service__text h3 { font-size: clamp(1.9rem, 2.6vw, 2.35rem); line-height: 1.12; margin-bottom: 0.9rem; }
+.service__text h3 { font-size: clamp(2.3rem, 3.4vw, 3.1rem); font-weight: 300; line-height: 1.08; letter-spacing: 0.015em; margin-bottom: 1rem; }
 .service__text p { color: var(--gray); font-size: 1rem; line-height: 1.75; margin-bottom: 1.7rem; }
 .service__link { font-family: var(--sans); font-size: 0.72rem; letter-spacing: 0.22em; text-transform: uppercase; color: var(--gold-deep); display: inline-flex; align-items: center; gap: 0.6rem; }
 .service__link span { transition: transform 0.35s var(--ease); }
