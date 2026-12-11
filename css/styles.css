@@ -182,7 +182,7 @@ section { padding: clamp(4.5rem, 9vw, 8rem) 0; }
   background-image:
     linear-gradient(90deg, rgba(28,19,13,0.58) 0%, rgba(28,19,13,0.22) 34%, rgba(28,19,13,0) 60%),
     linear-gradient(0deg, rgba(28,19,13,0.62) 0%, rgba(28,19,13,0.14) 28%, rgba(28,19,13,0) 50%),
-    url("../assets/img/hero3.jpg");
+    url("../assets/img/hero4.jpg");
   background-repeat: no-repeat, no-repeat, no-repeat;
   background-position: center, center, center;
   background-size: cover, cover, cover;
@@ -517,7 +517,7 @@ section { padding: clamp(4.5rem, 9vw, 8rem) 0; }
     align-items: flex-end;
     background-image:
       linear-gradient(180deg, rgba(28,19,13,0.3) 0%, rgba(28,19,13,0.12) 36%, rgba(28,19,13,0.8) 100%),
-      url("../assets/img/hero3.jpg");
+      url("../assets/img/hero4.jpg");
     background-position: center, center top;
     background-size: cover, cover;
   }
