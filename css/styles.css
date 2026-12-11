@@ -130,9 +130,19 @@ section { padding: clamp(4.5rem, 9vw, 8rem) 0; }
 }
 .nav__links a:hover, .nav__links a.active { color: var(--gold-deep); }
 .nav__links a:hover::after, .nav__links a.active::after { width: 100%; }
-.nav__cta { padding: 0.7rem 1.5rem; border: 1px solid var(--gold); color: var(--gold-deep) !important; }
-.nav__cta::after { display: none; }
-.nav__cta:hover { background: var(--gold); color: #fff !important; }
+.nav__cta { padding: 0.3rem 0; }
+
+/* Navbar sobre el hero (solo index: header transparente y sin scroll): texto blanco resaltado */
+@media (min-width: 901px) {
+  .header:not(.header--solid):not(.scrolled) .brand__name,
+  .header:not(.header--solid):not(.scrolled) .nav__links a {
+    color: #fff;
+    text-shadow: 0 1px 16px rgba(0,0,0,0.4);
+  }
+  .header:not(.header--solid):not(.scrolled) .brand__sub { color: rgba(255,255,255,0.92); }
+  .header:not(.header--solid):not(.scrolled) .nav__links a:hover,
+  .header:not(.header--solid):not(.scrolled) .nav__links a.active { color: #fff; }
+}
 
 /* Menú desplegable "Procedimientos" */
 .has-dropdown { position: relative; }
