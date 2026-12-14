@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="../css/styles.css?v=28" />
+  <link rel="stylesheet" href="../css/styles.css?v=29" />
 </head>
 <body>
 
@@ -40,24 +40,25 @@
     </nav>
   </header>
 
-  <section class="banner">
+  <section class="banner banner--center">
     <div class="wrap">
-      <div class="breadcrumb"><a href="../index.html">Inicio</a> / Cirugía de Busto</div>
-      <span class="eyebrow">Área 01</span>
       <h1>Cirugía de Busto</h1>
       <p>“El aumento de busto requiere experiencia, entrenamiento y un toque artístico.”
         Procedimientos planeados de forma individual para lograr forma, volumen y armonía naturales.</p>
     </div>
   </section>
 
-  <section>
-    <div class="wrap">
+  <section class="busto">
+    <div class="wrap busto__grid">
 
-      <!-- Aumento -->
-      <article class="proc reveal">
-        <div class="proc__media"><span class="ph">Imagen<br />Aumento de busto</span></div>
-        <div>
-          <span class="proc__index">01</span>
+      <figure class="busto__figure reveal">
+        <img src="../assets/img/busto-main.jpg" alt="Cirugía de busto — Dr. Jesús Alberto Muraira Segura" />
+      </figure>
+
+      <div class="busto__list">
+
+        <!-- Aumento -->
+        <article class="busto-proc reveal">
           <h3>Aumento de Busto <span>Implantes mamarios</span></h3>
           <p>Uno de los procedimientos más comunes en la práctica del Dr. Muraira. Aumenta el
             volumen y mejora la forma, el contorno y la simetría del seno para una figura más
@@ -65,96 +66,82 @@
           <p>Muchas pacientes lo eligen para recuperar la forma previa a los embarazos o el volumen
             perdido tras bajar de peso. La incisión se planea artísticamente y el implante se coloca
             por arriba o por debajo del músculo pectoral, según el resultado deseado.</p>
-          <div class="proc__tags"><span class="tag">Volumen</span><span class="tag">Simetría</span><span class="tag">Resultado natural</span></div>
-        </div>
-      </article>
+          <ul class="busto-proc__points">
+            <li>Volumen</li><li>Simetría</li><li>Resultado natural</li>
+          </ul>
+        </article>
 
-      <!-- Reafirmación -->
-      <article class="proc reveal">
-        <div class="proc__media"><span class="ph">Imagen<br />Reafirmación de busto</span></div>
-        <div>
-          <span class="proc__index">02</span>
+        <!-- Reafirmación -->
+        <article class="busto-proc reveal">
           <h3>Reafirmación de Busto <span>Levantamiento / Breast lift</span></h3>
           <p>Con el tiempo, el peso, los embarazos y la edad, la firmeza del busto cambia. El
             levantamiento reposiciona y reafirma el busto para lucir más juvenil, mejorando la forma
             y el contorno.</p>
           <p>Puede combinarse con implantes mamarios para un resultado aún más completo. Los tejidos
             internos se remodelan para prolongar la firmeza.</p>
-          <div class="proc__tags"><span class="tag">Firmeza</span><span class="tag">Rejuvenecimiento</span></div>
-        </div>
-      </article>
+          <ul class="busto-proc__points">
+            <li>Firmeza</li><li>Rejuvenecimiento</li>
+          </ul>
+        </article>
 
-      <!-- Reducción -->
-      <article class="proc reveal">
-        <div class="proc__media"><span class="ph">Imagen<br />Reducción de busto</span></div>
-        <div>
-          <span class="proc__index">03</span>
+        <!-- Reducción -->
+        <article class="busto-proc reveal">
           <h3>Reducción de Busto</h3>
           <p>Un busto muy grande puede causar dolor de espalda y cuello, alterar la postura e irritar
             la piel. La reducción alivia estos síntomas y brinda mayor comodidad y autoestima.</p>
           <p>El Dr. Muraira determina la técnica ideal según el tamaño, la forma y la caída, esculpiendo
             un busto proporcional, con proyección y balance natural.</p>
-          <div class="proc__tags"><span class="tag">Salud postural</span><span class="tag">Proporción</span></div>
-        </div>
-      </article>
+          <ul class="busto-proc__points">
+            <li>Salud postural</li><li>Proporción</li>
+          </ul>
+        </article>
 
-      <!-- Reconstrucción -->
-      <article class="proc reveal">
-        <div class="proc__media"><span class="ph">Imagen<br />Reconstrucción mamaria</span></div>
-        <div>
-          <span class="proc__index">04</span>
+        <!-- Reconstrucción -->
+        <article class="busto-proc reveal">
           <h3>Reconstrucción de Busto <span>Post-mastectomía</span></h3>
           <p>Para mujeres sometidas a mastectomía por cáncer mamario. El Dr. Muraira reconstruye el
             busto con una forma y apariencia natural, devolviendo bienestar físico y emocional.</p>
           <p>Puede realizarse mediante implante expansor y posterior implante definitivo, o con los
             propios tejidos de la paciente. También se reconstruyen pezón y areola.</p>
-          <div class="proc__tags"><span class="tag">Reconstructiva</span><span class="tag">Apariencia natural</span></div>
-        </div>
-      </article>
+          <ul class="busto-proc__points">
+            <li>Reconstructiva</li><li>Apariencia natural</li>
+          </ul>
+        </article>
 
-      <!-- Mama tuberosa -->
-      <article class="proc reveal">
-        <div class="proc__media"><span class="ph">Imagen<br />Mama tuberosa</span></div>
-        <div>
-          <span class="proc__index">05</span>
+        <!-- Mama tuberosa -->
+        <article class="busto-proc reveal">
           <h3>Mama Tuberosa</h3>
           <p>Anomalía en la que la base del busto es angosta y el escaso tejido proyecta la areola.
             Puede notarse desde la pubertad y afectar la autoestima.</p>
           <p>El Dr. Muraira ofrece aumento de busto y técnicas específicas para corregirla y obtener
             un resultado natural.</p>
-          <div class="proc__tags"><span class="tag">Corrección</span></div>
-        </div>
-      </article>
+          <ul class="busto-proc__points">
+            <li>Corrección</li>
+          </ul>
+        </article>
 
-      <!-- Asimetría -->
-      <article class="proc reveal">
-        <div class="proc__media"><span class="ph">Imagen<br />Asimetría mamaria</span></div>
-        <div>
-          <span class="proc__index">06</span>
+        <!-- Asimetría -->
+        <article class="busto-proc reveal">
           <h3>Asimetría Mamaria</h3>
           <p>Senos de diferente tamaño causados por un desarrollo desigual. Según el caso se corrige
             con reducción, aumento con implantes de distinto tamaño o reafirmación de uno de los senos.</p>
           <p>El objetivo es lograr las proporciones más armoniosas y naturales posibles.</p>
-          <div class="proc__tags"><span class="tag">Simetría</span><span class="tag">Personalizado</span></div>
-        </div>
-      </article>
+          <ul class="busto-proc__points">
+            <li>Simetría</li><li>Personalizado</li>
+          </ul>
+        </article>
 
-      <!-- Otros -->
-      <article class="proc reveal">
-        <div class="proc__media"><span class="ph">Imagen<br />Otros procedimientos</span></div>
-        <div>
-          <span class="proc__index">07</span>
+        <!-- Otros -->
+        <article class="busto-proc reveal">
           <h3>Otros Procedimientos de Busto</h3>
           <p>Correcciones más puntuales que también forman parte de la práctica del Dr. Muraira:</p>
-          <div class="proc__tags">
-            <span class="tag">Pezón invertido</span>
-            <span class="tag">Ausencia de pezón</span>
-            <span class="tag">Reducción de pezón</span>
-            <span class="tag">Reducción de areola</span>
-          </div>
-        </div>
-      </article>
+          <ul class="busto-proc__points">
+            <li>Pezón invertido</li><li>Ausencia de pezón</li>
+            <li>Reducción de pezón</li><li>Reducción de areola</li>
+          </ul>
+        </article>
 
+      </div>
     </div>
   </section>
 
