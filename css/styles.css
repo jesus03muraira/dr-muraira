@@ -376,17 +376,35 @@ section { padding: clamp(4.5rem, 9vw, 8rem) 0; }
 .edu__item:hover .edu__logo { transform: translateY(-3px); box-shadow: 0 14px 30px -18px rgba(22,22,26,0.45); }
 .edu__cap { margin-top: 0.8rem; font-size: 0.66rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--gray); text-align: center; line-height: 1.5; }
 
-/* Formación académica en banda ancha, debajo de la foto del doctor (logos grandes) */
+/* Título del doctor (otra tipografía) + leyenda */
+.doctor-name {
+  font-family: "Playfair Display", Georgia, serif;
+  font-weight: 600;
+  font-size: clamp(2.3rem, 5vw, 3.8rem);
+  line-height: 1.08;
+  letter-spacing: 0.005em;
+  color: var(--ink);
+}
+.doctor-tagline {
+  font-family: var(--serif);
+  font-style: italic;
+  color: var(--gold-deep);
+  font-size: clamp(1.1rem, 2vw, 1.45rem);
+  line-height: 1.4;
+  margin-top: 0.7rem;
+}
+
+/* Formación académica en banda ancha, debajo de la foto del doctor */
 .edu--wide { margin-top: clamp(3rem, 6vw, 5.5rem); text-align: center; }
 .edu--wide .edu__label { margin-bottom: clamp(1.6rem, 3vw, 2.4rem); font-size: 0.78rem; }
-.edu--wide .edu__logos { gap: clamp(1.5rem, 3.5vw, 3rem); align-items: stretch; }
-.edu--wide .edu__logo { height: clamp(200px, 24vw, 300px); border-radius: 10px; padding: clamp(1.8rem, 3.5vw, 3rem); }
-.edu--wide .edu__cap { margin-top: 1.4rem; font-size: 0.82rem; letter-spacing: 0.14em; }
+.edu--wide .edu__logos { gap: clamp(1.4rem, 3vw, 2.4rem); align-items: stretch; max-width: 900px; margin-inline: auto; }
+.edu--wide .edu__logo { height: clamp(160px, 18vw, 220px); border-radius: 10px; padding: clamp(1.5rem, 3vw, 2.4rem); }
+.edu--wide .edu__cap { margin-top: 1.2rem; font-size: 0.78rem; letter-spacing: 0.14em; }
 .edu--wide .proc__more { margin-top: clamp(2.2rem, 4vw, 3.2rem); }
 .edu--wide .proc__more .btn { padding: 1.1rem 3rem; font-size: 0.82rem; }
 @media (max-width: 760px) {
-  .edu--wide .edu__logos { flex-direction: column; gap: 1.8rem; }
-  .edu--wide .edu__logo { height: clamp(180px, 50vw, 240px); }
+  .edu--wide .edu__logos { flex-direction: column; gap: 1.6rem; }
+  .edu--wide .edu__logo { height: clamp(150px, 42vw, 200px); }
 }
 
 /* =========================================================
