@@ -402,38 +402,44 @@ section { padding: clamp(4.5rem, 9vw, 8rem) 0; }
 .proc__tags { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 1.6rem; }
 .tag { font-size: 0.68rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--gray); border: 1px solid var(--line); padding: 0.45rem 0.9rem; }
 
-/* ===== Página de busto: imagen única grande + lista de procedimientos ===== */
+/* ===== Página de busto: fondo blanco + imagen única grande a sangre ===== */
+.page-busto { background: #fff; }
+.page-busto .header--solid { background: rgba(255,255,255,0.92); }
+.page-busto .banner { background: #fff; border-bottom: 0; }
+.busto { background: #fff; padding: 0; }
+
 .busto__grid {
   display: grid;
-  grid-template-columns: 0.92fr 1.08fr;
-  gap: clamp(2.5rem, 6vw, 6rem);
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+  gap: clamp(2.2rem, 4.5vw, 4.5rem);
   align-items: start;
-  padding: clamp(3rem, 6vw, 6rem) 0;
+  /* sin padding a la izquierda: la foto llega al borde. Gutter sólo a la derecha */
+  padding: 0 clamp(1.5rem, 5vw, 5rem) clamp(3rem, 6vw, 6rem) 0;
 }
-.busto__figure { position: sticky; top: 108px; margin: 0; }
+.busto__figure { position: sticky; top: 96px; margin: 0; }
 .busto__figure img { width: 100%; height: auto; display: block; }
-.busto__list { display: flex; flex-direction: column; }
-.busto-proc { padding: clamp(1.8rem, 3.2vw, 2.8rem) 0; border-top: 1px solid var(--line); }
+.busto__list { display: flex; flex-direction: column; padding-top: clamp(1.5rem, 3vw, 3rem); }
+.busto-proc { padding: clamp(1.6rem, 2.8vw, 2.4rem) 0; border-top: 1px solid var(--line); }
 .busto-proc:first-child { border-top: 0; padding-top: 0; }
 .busto-proc h3 {
-  margin: 0 0 1rem; color: var(--ink);
+  margin: 0 0 0.85rem; color: var(--ink);
   font-family: var(--serif); font-weight: 500;
-  font-size: clamp(1.55rem, 2.5vw, 2.1rem); line-height: 1.12;
+  font-size: clamp(1.25rem, 1.9vw, 1.7rem); line-height: 1.12;
 }
 .busto-proc h3 span {
-  display: block; font-size: 0.74rem; font-family: var(--sans);
-  letter-spacing: 0.22em; text-transform: uppercase; color: var(--gold-deep);
-  margin-top: 0.55rem; font-weight: 400;
+  display: block; font-size: 0.68rem; font-family: var(--sans);
+  letter-spacing: 0.2em; text-transform: uppercase; color: var(--gold-deep);
+  margin-top: 0.5rem; font-weight: 400;
 }
-.busto-proc p { color: var(--gray); }
-.busto-proc p + p { margin-top: 0.9rem; }
+.busto-proc p { color: var(--gray); font-size: 0.9rem; line-height: 1.6; }
+.busto-proc p + p { margin-top: 0.8rem; }
 .busto-proc__points {
-  list-style: none; margin: 1.3rem 0 0; padding: 0;
-  display: flex; flex-wrap: wrap; gap: 0.55rem 1.7rem;
+  list-style: none; margin: 1.1rem 0 0; padding: 0;
+  display: flex; flex-wrap: wrap; gap: 0.5rem 1.6rem;
 }
 .busto-proc__points li {
-  position: relative; padding-left: 1rem;
-  font-size: 0.72rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--gray);
+  position: relative; padding-left: 0.95rem;
+  font-size: 0.66rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--gray);
 }
 .busto-proc__points li::before {
   content: ""; position: absolute; left: 0; top: 0.42em;
@@ -441,8 +447,9 @@ section { padding: clamp(4.5rem, 9vw, 8rem) 0; }
 }
 
 @media (max-width: 860px) {
-  .busto__grid { grid-template-columns: 1fr; gap: 2.5rem; }
-  .busto__figure { position: static; max-width: 440px; margin: 0 auto; }
+  .busto__grid { grid-template-columns: 1fr; gap: 2rem; padding: 0 0 2.5rem; }
+  .busto__figure { position: static; margin: 0; }
+  .busto__list { padding: 0 1.4rem; }
 }
 
 /* =========================================================
