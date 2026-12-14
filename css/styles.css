@@ -462,6 +462,27 @@ section { padding: clamp(4.5rem, 9vw, 8rem) 0; }
 }
 .page-rostro .proc__media:has(img) img { height: auto; object-fit: contain; }
 
+/* Bloque principal de rostro: foto grande (izq) + procedimientos (der), estilo busto */
+.facegroup { padding-bottom: clamp(2rem, 4vw, 3rem); }
+.facegroup__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: clamp(2.2rem, 4.5vw, 4.8rem);
+  align-items: start;
+}
+.facegroup__figure { position: sticky; top: 100px; margin: 0; }
+.facegroup__figure img { width: 100%; height: auto; display: block; border-radius: 4px; }
+.facegroup__list { display: flex; flex-direction: column; }
+@media (max-width: 860px) {
+  .facegroup__grid { grid-template-columns: 1fr; gap: 2rem; }
+  .facegroup__figure { position: static; max-width: 460px; margin: 0 auto; }
+}
+
+/* Nariz y labios: foto propia, un poco más grande */
+.face-solo { padding-top: clamp(1rem, 2vw, 2rem); }
+.page-rostro .proc--big { grid-template-columns: 1.3fr 1.2fr; }
+.page-rostro .proc--big + .proc--big { margin-top: clamp(2rem, 4vw, 3.5rem); }
+
 /* ===== Página de busto: fondo blanco + imagen única grande a sangre ===== */
 .page-busto { background: #fff; }
 .page-busto .header--solid { background: rgba(255,255,255,0.92); }
