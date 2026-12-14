@@ -135,13 +135,20 @@ section { padding: clamp(4.5rem, 9vw, 8rem) 0; }
 /* Navbar sobre el hero (solo index: header transparente y sin scroll): texto blanco resaltado */
 @media (min-width: 901px) {
   .header:not(.header--solid):not(.scrolled) .brand__name,
-  .header:not(.header--solid):not(.scrolled) .nav__links a {
+  .header:not(.header--solid):not(.scrolled) .nav__links > li > a {
     color: #fff;
     text-shadow: 0 1px 16px rgba(0,0,0,0.4);
   }
   .header:not(.header--solid):not(.scrolled) .brand__sub { color: rgba(255,255,255,0.92); }
-  .header:not(.header--solid):not(.scrolled) .nav__links a:hover,
-  .header:not(.header--solid):not(.scrolled) .nav__links a.active { color: #fff; }
+  .header:not(.header--solid):not(.scrolled) .nav__links > li > a:hover,
+  .header:not(.header--solid):not(.scrolled) .nav__links > li > a.active { color: #fff; }
+  /* Enlaces dentro del desplegable: siempre oscuros y legibles sobre el fondo claro */
+  .header:not(.header--solid):not(.scrolled) .dropdown a {
+    color: var(--ink);
+    text-shadow: none;
+  }
+  .header:not(.header--solid):not(.scrolled) .dropdown a:hover,
+  .header:not(.header--solid):not(.scrolled) .dropdown a.active { color: var(--gold-deep); }
 }
 
 /* Menú desplegable "Procedimientos" */
