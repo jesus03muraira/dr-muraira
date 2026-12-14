@@ -445,6 +445,16 @@ section { padding: clamp(4.5rem, 9vw, 8rem) 0; }
 .proc__tags { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 1.6rem; }
 .tag { font-size: 0.68rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--gray); border: 1px solid var(--line); padding: 0.45rem 0.9rem; }
 
+/* Bullet points de procedimientos (en vez de recuadros) */
+.proc__points { list-style: none; margin: 1.6rem 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.55rem 1.8rem; }
+.proc__points li { position: relative; padding-left: 1rem; font-size: 0.72rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--gray); }
+.proc__points li::before { content: ""; position: absolute; left: 0; top: 0.45em; width: 5px; height: 5px; border-radius: 50%; background: var(--gold); }
+
+/* Página Rejuvenecimiento Facial: sin líneas divisorias ni contornos dorados en las fotos */
+.page-rostro .proc { border-top: 0; }
+.page-rostro .proc:last-child { border-bottom: 0; }
+.page-rostro .proc__media { border: 0; }
+
 /* ===== Página de busto: fondo blanco + imagen única grande a sangre ===== */
 .page-busto { background: #fff; }
 .page-busto .header--solid { background: rgba(255,255,255,0.92); }
