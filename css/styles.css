@@ -377,11 +377,15 @@ section { padding: clamp(4.5rem, 9vw, 8rem) 0; }
 .edu__cap { margin-top: 0.8rem; font-size: 0.66rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--gray); text-align: center; line-height: 1.5; }
 
 /* Título del doctor (otra tipografía) + leyenda */
+/* La columna de texto arranca a la par del tope de la foto del doctor */
+.split--top { align-items: start; }
+.split--top .doctor-name { margin-top: -0.35rem; }
+
 .doctor-name {
   font-family: "Playfair Display", Georgia, serif;
-  font-weight: 600;
-  font-size: clamp(2.3rem, 5vw, 3.8rem);
-  line-height: 1.08;
+  font-weight: 500;
+  font-size: clamp(2rem, 4vw, 3.1rem);
+  line-height: 1.1;
   letter-spacing: 0.005em;
   color: var(--ink);
 }
@@ -393,6 +397,7 @@ section { padding: clamp(4.5rem, 9vw, 8rem) 0; }
   line-height: 1.4;
   margin-top: 0.7rem;
 }
+.split--top p:not(.doctor-tagline) { font-size: 1.14rem; line-height: 1.75; }
 
 /* Formación académica en banda ancha, debajo de la foto del doctor */
 .edu--wide { margin-top: clamp(3rem, 6vw, 5.5rem); text-align: center; }
