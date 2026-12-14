@@ -454,6 +454,13 @@ section { padding: clamp(4.5rem, 9vw, 8rem) 0; }
 .page-rostro .proc { border-top: 0; }
 .page-rostro .proc:last-child { border-bottom: 0; }
 .page-rostro .proc__media { border: 0; }
+/* Fotos reales en su proporción original (horizontal), sin recortar */
+.page-rostro .proc__media:has(img) {
+  aspect-ratio: auto;
+  background: none;
+  position: sticky; top: 120px;
+}
+.page-rostro .proc__media:has(img) img { height: auto; object-fit: contain; }
 
 /* ===== Página de busto: fondo blanco + imagen única grande a sangre ===== */
 .page-busto { background: #fff; }
