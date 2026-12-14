@@ -451,7 +451,7 @@ section { padding: clamp(4.5rem, 9vw, 8rem) 0; }
 .proc__points li::before { content: ""; position: absolute; left: 0; top: 0.45em; width: 5px; height: 5px; border-radius: 50%; background: var(--gold); }
 
 /* Página Rejuvenecimiento Facial: sin líneas divisorias ni contornos dorados en las fotos */
-.page-rostro .proc { border-top: 0; }
+.page-rostro .proc { border-top: 0; grid-template-columns: 1.15fr 1.35fr; }
 .page-rostro .proc:last-child { border-bottom: 0; }
 .page-rostro .proc__media { border: 0; }
 /* Fotos reales en su proporción original (horizontal), sin recortar */
